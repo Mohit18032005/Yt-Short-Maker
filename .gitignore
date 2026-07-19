@@ -1,0 +1,29 @@
+# Node dependencies
+node_modules/
+
+# Python virtual environment
+backend/venv/
+venv/
+.venv/
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Temporary storage (media files, downloaded videos)
+temp_storage/
+backend/temp_storage/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo

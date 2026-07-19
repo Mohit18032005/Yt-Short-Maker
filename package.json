@@ -1,0 +1,13 @@
+{
+  "name": "shorts-generator-monorepo",
+  "version": "1.0.0",
+  "description": "SaaS Shorts Generator MVP Monorepo",
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "cd backend && source venv/bin/activate && python run.py",
+    "dev": "npx concurrently --kill-others \"npm run dev:backend\" \"npm run dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
